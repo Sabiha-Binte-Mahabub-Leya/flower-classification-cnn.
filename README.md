@@ -33,7 +33,7 @@ Validation accuracy stayed slightly above training accuracy, so the model is not
 ## Run it
 1. Open `CNN_23_50978_1.ipynb` in Google Colab and pick a GPU runtime.
 2. Run all cells. The dataset downloads automatically with `kagglehub`.
-3. To skip training, load the saved weights: `model.load_state_dict(torch.load("CNN_23-50978-1 (2).pth"))`.
+3. To skip training, load the saved weights: `model.load_state_dict(torch.load("CNN_23-50978-1 (2).pth", map_location=device))`.
 
 ## Next steps
 Transfer learning (ResNet-18 / EfficientNet), 224×224 inputs, stronger augmentation (MixUp/CutMix) and early stopping.
